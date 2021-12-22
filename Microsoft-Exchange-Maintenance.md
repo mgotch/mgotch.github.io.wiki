@@ -1,6 +1,6 @@
      #Start Maintenance
      $MyServer = $env:COMPUTERNAME
-     $HUB = SERV112.vnipigas.ru
+     $HUB = 
      $MyServer
      Set-ServerComponentState $MyServer -Component HubTransport -State Draining -Requester Maintenance
      Restart-Service MSExchangeTransport
