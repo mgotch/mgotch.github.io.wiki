@@ -2,9 +2,11 @@
 $MyServer = $env:COMPUTERNAME  
 $HUB = SERV  
 $MyServer  
-Set-ServerComponentState $MyServer -Component HubTransport -State Draining -Requester Maintenance
-Restart-Service MSExchangeTransport
-Restart-Service MSExchangeFrontEndTransport
+
+   Set-ServerComponentState $MyServer -Component HubTransport -State Draining -Requester Maintenance
+   Restart-Service MSExchangeTransport
+   Restart-Service MSExchangeFrontEndTransport
+
 Redirect-Message -Server $MyServer -Target $HUB
 Suspend-ClusterNode $MyServer
 Set-MailboxServer $MyServer -DatabaseCopyActivationDisabledAndMoveNow $True
