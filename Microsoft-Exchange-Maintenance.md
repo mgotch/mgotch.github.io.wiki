@@ -1,7 +1,7 @@
-   #Start Maintenance
-   $MyServer = $env:COMPUTERNAME
-$HUB = SERV
-$MyServer
+#Start Maintenance  
+$MyServer = $env:COMPUTERNAME  
+$HUB = SERV  
+$MyServer  
 Set-ServerComponentState $MyServer -Component HubTransport -State Draining -Requester Maintenance
 Restart-Service MSExchangeTransport
 Restart-Service MSExchangeFrontEndTransport
