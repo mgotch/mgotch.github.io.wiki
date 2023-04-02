@@ -1,12 +1,12 @@
 1) Загружаемся с диска Windows 7.
 2) На первом экране нажимаем SHIFT-F10, откроется командная строка
 3) Создаем VHD файл и монтируем его
-
- diskpart
- create vdisk file=c:win7.vhd type=fixed maximum=16000
- select vdisk file=c:win7.vhd
- attach vdisk
-
+```
+diskpart
+create vdisk file=c:win7.vhd type=fixed maximum=16000
+select vdisk file=c:win7.vhd
+attach vdisk
+```
 ![image](https://user-images.githubusercontent.com/38715692/229348600-99c497a1-b6f1-4920-a753-7152ef2d4c90.png)
 
 4) Ставим в подмонтированный диск Windows 7.
