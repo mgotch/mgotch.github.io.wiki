@@ -8,17 +8,18 @@
 Загружаемся с установочного диска Windows 7.
 Необходимо создать на новом HDD раздел, и скопировать на него готовый VHD с Windows 7 (с сети, портативного накопителя и т.д.). Думаю здесь пояснения не нужны.
 
-Запускаем cmd.exe (SHIFT+F10) и делаем раздел активным
+1. Запускаем cmd.exe (SHIFT+F10) и делаем раздел активным
 
 ![image](https://user-images.githubusercontent.com/38715692/229299218-25748d9d-fbf5-42f6-ab7b-360fe69e8fde.png)
 
-Монтируем VHD. Это необходимо, чтобы в дальнейшем утилита bootrec увидела установленную ОС.
-ffb3520eb582d98f3f592d201f0a4f55.png
+2. Монтируем VHD. Это необходимо, чтобы в дальнейшем утилита bootrec увидела установленную ОС.
+![image](https://user-images.githubusercontent.com/38715692/229348499-70082d9a-1141-4814-82e6-4f033746a5d5.png)
+
 3. Копируем с компакт диска загрузчик bootmgr.
 
-916ccf59273cb9304c5266d922e5f4ae.png
+![image](https://user-images.githubusercontent.com/38715692/229348507-52256cd4-10d1-43e1-8385-edc13b629bae.png)
 
 Запускаем утилиту BootRec с параметрами /fixboot, /fixmbr, /rebuild
-3986751029c34f3a8f5141146404d524.png
+![image](https://user-images.githubusercontent.com/38715692/229348519-6c55f656-e8e3-4253-be40-7e184fd9ac60.png)
 
 Перезагружаемся, готово!
