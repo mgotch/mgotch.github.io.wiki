@@ -1,0 +1,1 @@
+Failover Cluster Manager: остается машина и конфигурационные файлы
