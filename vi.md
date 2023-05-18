@@ -1,6 +1,7 @@
 vimtutor
 
 u - undo
+ctrl + R - redo
 
 ### Навигация  
 G  или ctrl end- до конца файла  
