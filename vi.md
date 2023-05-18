@@ -1,5 +1,7 @@
 vimtutor
 
+u - undo
+
 ### Навигация  
 G  или ctrl end- до конца файла  
 1G или gg или ctrl home - первая строка  
