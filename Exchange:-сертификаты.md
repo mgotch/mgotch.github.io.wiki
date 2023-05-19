@@ -1,4 +1,5 @@
 #### Пример шаблона
+[Шаблон](https://github.com/mgotch/mgotch.github.io/blob/main/files/Exchange/owa.inf)
 
 #### Запрос сертификата
 ```
