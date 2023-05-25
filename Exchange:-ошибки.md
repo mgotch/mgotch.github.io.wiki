@@ -5,3 +5,10 @@
 * Убрать логи
 * Смонтировать
 * Повторить создание копии
+
+
+### Message : Error: Mailbox changes failed to replicate. Database e725c402-150d-40aa-819f-3637184e7890 doesn't
+satisfy the constraint SecondCopy because the commit time 9/13/2021 9:59:38 AM isn't guaranteed by
+replication time 12/31/9999 11:59:59 PM.
+
+Set-MailboxDatabase -identity <target database> -DataMoveReplicationConstraint None
