@@ -9,4 +9,4 @@ Lingering objects are objects in AD than have been created, replicated, deleted,
 
 Active Directory logs an array of events and replication status codes when lingering objects are detected. It is important to note that **while errors appear on the destination DC, it is the source DC being replicated** from that contains the lingering object that is blocking replication
 
-`Repadmin /removelingeringobjects <DNS DC_with_object> <guid DC_without_the_object> <Naming Context> /ADVISORY_MODE`
+`Repadmin /removelingeringobjects <DNS DC_with_the_object> <guid DC_without_the_object> <Naming Context> /ADVISORY_MODE`
