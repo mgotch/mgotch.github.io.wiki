@@ -1,5 +1,5 @@
-https://techcommunity.microsoft.com/t5/ask-the-directory-services-team/remove-lingering-objects-that-cause-ad-replication-error-8606/ba-p/400292
-https://learn.microsoft.com/en-us/troubleshoot/windows-server/identity/active-directory-replication-event-id-1388-1988
+https://techcommunity.microsoft.com/t5/ask-the-directory-services-team/remove-lingering-objects-that-cause-ad-replication-error-8606/ba-p/400292  
+https://learn.microsoft.com/en-us/troubleshoot/windows-server/identity/active-directory-replication-event-id-1388-1988  
 http://aka.ms/MSFTLoL
 
 Lingering objects are objects in AD than have been created, replicated, deleted, and then garbage collected on at least the DC that originated the deletion but still exist as live objects on one or more DCs in the same forest. 
