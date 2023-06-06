@@ -3,8 +3,8 @@ https://learn.microsoft.com/en-us/troubleshoot/windows-server/identity/active-di
 http://aka.ms/MSFTLoL
 
 Lingering objects are objects in AD than have been created, replicated, deleted, and then garbage collected on at least the DC that originated the deletion but still exist as live objects on one or more DCs in the same forest. 
-# Long-term replication failures
-# Time jumps
-# USN Rollbacks
+* Long-term replication failures
+* Time jumps
+* USN Rollbacks
 
 Active Directory logs an array of events and replication status codes when lingering objects are detected. It is important to note that **while errors appear on the destination DC, it is the source DC being replicated** from that contains the lingering object that is blocking replication
