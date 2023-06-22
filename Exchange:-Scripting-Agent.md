@@ -40,4 +40,5 @@ DN пользователя, запустившего командлет
 Переменные не сохраняются между сессиями, можно их не удалять (remove-variable).
 
 http://www.alexxhost.ru/2011/05/scripting-agents-cmdlet-extension.html
+
 https://habr.com/ru/sandbox/86137/
