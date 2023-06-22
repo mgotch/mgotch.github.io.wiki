@@ -30,11 +30,11 @@ UserSpecifiedParameters : {Identity}
 ProvisioningCache       : Microsoft.Exchange.Data.Directory.ProvisioningCache.ProvisioningCache
 ```
 #### TaskName 
-имя командлета, вызвавшего обработку (обработка может срабатывать на несколько командлетов - <Feature Name="WelcomeEmail" Cmdlets="New-Mailbox,Enable-Mailbox">)
+Имя командлета, вызвавшего обработку (обработка может срабатывать на несколько командлетов - `<Feature Name="WelcomeEmail" Cmdlets="New-Mailbox,Enable-Mailbox">`)
 #### UserScope 
 DN пользователя, запустившего командлет
 #### UserSpecifiedParameters 
-имена и значения параметров, переданных в командлет 
+Имена и значения параметров, переданных в командлет 
 `$provisioningHandler.UserSpecifiedParameters|fl|out-file -Append $logpath`
 
 Переменные не сохраняются между сессиями, можно их не удалять (remove-variable).
