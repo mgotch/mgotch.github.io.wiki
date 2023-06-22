@@ -3,14 +3,14 @@
 # Scripting Agent
 
 Включается глобально для всей организации Exchange, необходимо разместить файл ScriptingAgentConfig.xml до включения.
-
-**Статус:** 
-`Get-CmdletExtensionAgent|ft Name, Priority, Enabled`
-
-**Включить:**`Enable-CmdletExtensionAgent "Scripting Agent"`
-
-**Отключить:**`Disable-CmdletExtensionAgent "Scripting Agent"`
-
+```powershell
+# Статус 
+Get-CmdletExtensionAgent|ft Name, Priority, Enabled 
+#Включить 
+Enable-CmdletExtensionAgent "Scripting Agent" 
+#Отключить:
+Disable-CmdletExtensionAgent "Scripting Agent"
+```
 ## Параметры
 
 ### $succeeded 
@@ -21,7 +21,7 @@
 ### $provisioningHandler
 
 Структура объекта:
-```
+```yaml
 TaskName                : Enable-Mailbox
 LogMessage              : Microsoft.Exchange.Configuration.Tasks.LogMessageDelegate
 WriteError              : Microsoft.Exchange.Configuration.Tasks.WriteErrorDelegate
