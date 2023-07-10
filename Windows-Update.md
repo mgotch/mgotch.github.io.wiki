@@ -2,17 +2,19 @@
 [https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols-windows-update](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols-windows-update)
 
 Var 1 
-Copy all the files in %temp%\WindowsUpdateLog\SymCache from the online machine to %temp%\WindowsUpdateLog\SymCache on the offline machine.
+Copy all the files in %temp%\WindowsUpdateLog\SymCache from the online machine to %temp%\WindowsUpdateLog\SymCache on the offline machine. 
 
 Var 2
-`files.txt 
+`
+files.txt 
 c:\windows\system32\storewuauth.dll 
 c:\windows\system32\wuapi.dll 
 c:\windows\system32\wuauclt.exe 
 c:\windows\system32\wuaueng.dll 
 c:\windows\system32\wuautoappupdate.dll 
 c:\windows\system32\wuuhext.dll 
-c:\windows\system32\wuuhmobile.dll`
+c:\windows\system32\wuuhmobile.dll
+`
 
 symchk.exe /it files.txt /om wu.txt
 
