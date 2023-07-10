@@ -2,7 +2,7 @@
 [https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols-windows-update](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols-windows-update)
 
 Var 1  
-Copy all the files in %temp%\WindowsUpdateLog\SymCache from the online machine to %temp%\WindowsUpdateLog\SymCache on the offline machine. 
+Copy all the files in **%temp%\WindowsUpdateLog\SymCache** from the online machine to **%temp%\WindowsUpdateLog\SymCache** on the offline machine. 
 
 Var 2
 
@@ -17,7 +17,14 @@ c:\windows\system32\wuuhext.dll
 c:\windows\system32\wuuhmobile.dll
 ```
 
-symchk.exe /it files.txt /om wu.txt
+На исходной машине  
+`symchk.exe /it files.txt /om wu.txt`
+
+На машине с Интернет
+```
+mkdir C:\symbols\
+symchk.exe /im wu.txt /s srv*C:\symbols\*https://msdl.microsoft.com/download/symbols
+```
 
 
 ### Using a Manifest File with SymChk
