@@ -3,7 +3,7 @@
 
 # Microsoft Exchange
 [Обслуживание](https://github.com/mgotch/mgotch.github.io/wiki/Exchange:-Maintenance)  
-[Scripting Agent] (https://github.com/mgotch/mgotch.github.io/wiki/Exchange:-Scripting-Agent)
+[Scripting Agent](https://github.com/mgotch/mgotch.github.io/wiki/Exchange:-Scripting-Agent)
 # PowerShell
 
 
