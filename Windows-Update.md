@@ -6,7 +6,7 @@
 1601.01.01 03:00:00.0000000 356   2076                  Unknown( 10): GUID=fbf46613-33f0-3872-c248-268156b5ca06 (No Format Information found).
 1601.01.01 03:00:00.0000000 356   1652                  Unknown( 35): GUID=fbf46613-33f0-3872-c248-268156b5ca06 (No Format Information found).
 ```
-### Offline Symbols for Windows Update
+## Offline Symbols for Windows Update
 [https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols-windows-update](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols-windows-update)
 
 ### Var 1  
