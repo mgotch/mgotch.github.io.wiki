@@ -1,0 +1,1 @@
+https://learn.microsoft.com/ru-ru/exchange/troubleshoot/email-delivery/imceaex-ndr
