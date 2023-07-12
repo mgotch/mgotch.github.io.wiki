@@ -37,7 +37,7 @@ symchk.exe /im wu-manifest.txt /s srv*C:\symbols\*https://msdl.microsoft.com/dow
 ```
 
 Файлы символов будут скачаны в каталог `c:\symbols\`  
-Скачанные директории с  файлами копируем в каталог на исходной машине.  
+Скачанные директории с  файлами копируем в каталог `%temp%\WindowsUpdateLog\SymCache (C:\Users\gotch\AppData\Local\Temp\WindowsUpdateLog\SymCache)` на исходной машине.  
 Запускаем `Get-WindowsUpdateLog` и убеждаемся, что теперь файл рендерится корректно.
 
 [Offline Symbols for Windows Update](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols-windows-update)  
