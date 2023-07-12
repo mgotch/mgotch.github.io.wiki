@@ -56,6 +56,11 @@ symchk.exe /im wu-manifest.txt /s srv*C:\symbols\*https://msdl.microsoft.com/dow
 Файлы символов будут скачаны в каталог `c:\symbols\`  
 Скачанные директории с  файлами копируем в каталог `%temp%\WindowsUpdateLog\SymCache (C:\Users\gotch\AppData\Local\Temp\WindowsUpdateLog\SymCache)` на исходной машине.  
 Запускаем `Get-WindowsUpdateLog` и убеждаемся, что теперь файл рендерится корректно.
-
+```
+2023.06.29 21:13:54.0199385 984   4288  Agent           WU client version 10.0.14393.4651
+2023.06.29 21:13:54.0200794 984   4288  Agent           SleepStudyTracker: Machine is non-AOAC. Sleep study tracker disabled.
+2023.06.29 21:13:54.0201808 984   4288  Agent           Base directory: C:\Windows\SoftwareDistribution
+2023.06.29 21:13:54.0205459 984   4288  Agent           Datastore directory: C:\Windows\SoftwareDistribution\DataStore\DataStore.edb
+```
 [Offline Symbols for Windows Update](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols-windows-update)  
 [Using a Manifest File with SymChk](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/using-a-manifest-file-with-symchk)
