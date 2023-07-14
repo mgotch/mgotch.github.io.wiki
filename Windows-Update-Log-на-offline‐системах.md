@@ -53,6 +53,12 @@ mkdir C:\symbols\
 symchk.exe /im wu-manifest.txt /s srv*C:\symbols\*https://msdl.microsoft.com/download/symbols
 ```
 
+
+
+>If you include the string `srv*localcache*symbolstore` in your symbol path, the debugger uses a symbol server to get symbols from the symbolstore and caches them in the localcache directory. For example, the following command tells the debugger to get symbols from the [Microsoft symbol server](https://msdl.microsoft.com/download/symbols) store and cache the symbols in `c:\MyServerSymbols`.
+`.sympath srv*C:\MyServerSymbols*https://msdl.microsoft.com/download/symbols`
+https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbol-path
+
 Файлы символов будут скачаны в каталог `c:\symbols\`  
 Скачанные директории с  файлами копируем в каталог `%temp%\WindowsUpdateLog\SymCache (C:\Users\gotch\AppData\Local\Temp\WindowsUpdateLog\SymCache)` на исходной машине.  
 Запускаем `Get-WindowsUpdateLog` и убеждаемся, что теперь файл рендерится корректно.
