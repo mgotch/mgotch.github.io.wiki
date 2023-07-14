@@ -1,7 +1,13 @@
 На Windows Server 2016 и новее нет текстового файла журнала обновлений `C:\Windows\WindowsUpdate.log`. Логи ведутся в формате `*.etl`, файлы хранятся в каталоге `C:\Windows\Logs\WindowsUpdate`
 
 Для рендеринга в текстовый файл используется командлет `Get-WindowsUpdateLog`. 
-При этом в Windows Server 2019 файлы etl содержат необходимую текстовую информацию для рендеринга, а в Windows Server 2016 нужны файлы символов `*.pdb` компонентов службы обновления. Командлет ищет символы в каталоге текущего пользователя `%temp%\WindowsUpdateLog\SymCache`. Если символы не найдены, делается попытка их скачать. В случаях, когда сервер не имеет доступа в Интернет, файлы не будут скачаны, а журнал будет иметь следующий нечитаемый вид:
+При этом в Windows Server 2019 файлы etl содержат необходимую текстовую информацию для рендеринга
+
+```
+For Windows 10 versions prior to 1709 (OS Build 16299), this cmdlet requires access to a Microsoft symbol server, and log decoding must be run from a Windows 10 version earlier than 1709. 
+Logs from Windows 10, version 1709 onward do not require a Microsoft symbol server, and need to be decoded from Windows 10, versions 1709 or higher.
+```
+В Windows Server 2016 нужны файлы символов `*.pdb` компонентов службы обновления. Командлет ищет символы в каталоге текущего пользователя `%temp%\WindowsUpdateLog\SymCache`. Если символы не найдены, делается попытка их скачать. В случаях, когда сервер не имеет доступа в Интернет, файлы не будут скачаны, а журнал будет иметь следующий нечитаемый вид:
 ```
 1601.01.01 03:00:00.0000000 356   2076                  Unknown( 35): GUID=fbf46613-33f0-3872-c248-268156b5ca06 (No Format Information found).
 1601.01.01 03:00:00.0000000 356   2076                  Unknown( 10): GUID=fbf46613-33f0-3872-c248-268156b5ca06 (No Format Information found).
@@ -71,3 +77,5 @@ https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbol-path
 ```
 [Offline Symbols for Windows Update](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols-windows-update)  
 [Using a Manifest File with SymChk](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/using-a-manifest-file-with-symchk)
+
+For Windows 10 versions prior to 1709 (OS Build 16299), this cmdlet requires access to a Microsoft symbol server, and log decoding must be run from a Windows 10 version earlier than 1709. Logs from Windows 10, version 1709 onward do not require a Microsoft symbol server, and need to be decoded from Windows 10, versions 1709 or higher.
