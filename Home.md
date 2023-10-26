@@ -11,7 +11,8 @@
 https://github.com/mgotch/mgotch.github.io/wiki/Windows-Update
 
 # Linux
-https://github.com/mgotch/mgotch.github.io/wiki/vi
+[vi](https://github.com/mgotch/mgotch.github.io/wiki/vi)   
+[Start](https://github.com/mgotch/mgotch.github.io/wiki/Linux%E2%80%90Start)
 
 # Notes 
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
