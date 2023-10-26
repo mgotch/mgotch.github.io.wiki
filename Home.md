@@ -10,6 +10,9 @@
 # Windows
 https://github.com/mgotch/mgotch.github.io/wiki/Windows-Update
 
+# Linux
+https://github.com/mgotch/mgotch.github.io/wiki/vi
+
 # Notes 
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
