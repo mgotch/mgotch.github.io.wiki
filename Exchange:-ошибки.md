@@ -14,3 +14,33 @@
 При добавлении копии
 
 `Set-MailboxDatabase -identity <target database> -DataMoveReplicationConstraint None`
+
+### MSExchange Configuration Core Event ID1 he type initializer for 'Microsoft.Exchange.Configuration.TenantMonitoring.TenantMonitor' threw an exception
+
+```
+Log Name:      Application
+Source:        MSExchange Configuration Core
+Event ID:      1
+Level:         Error
+Description:
+The description for Event ID 1 from source MSExchange Configuration Core cannot be found. 
+The following information was included with the event: 
+13688
+w3wp.exe
+Exception from  CmdletHealthCountersModule.Task_IterateCompleted: System.TypeInitializationException: The type initializer for 'Microsoft.Exchange.Configuration.TenantMonitoring.TenantMonitor' threw an exception. ---> System.InvalidOperationException: Cannot load Counter Name data because an invalid index '' was read from the registry.
+```
+
+Помогло:  
+```
+lodctr /r
+cd C:\windows\SysWOW64
+lodctr /r
+```
+
+>Есть предположение, что надо просто загрузить два раза (lodctr /r [Error 2...] lodctr /r [OK])
+
+Не помогло:  
+https://learn.microsoft.com/en-US/exchange/troubleshoot/setup/event-106-msexchange-common
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Perflib\009\
+
+`New-perfcounters –definitionfilename “C:\Program Files\Microsoft\Exchange Server\V15\Setup\Perf\MSExchangeTenantMonitoringPerformanceCounters.xml"`
