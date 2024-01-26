@@ -2,6 +2,7 @@
 
 find ./ -name "file"
 
+nohup
 
 # vi
 vimtutor
