@@ -9,6 +9,15 @@ Select *, @{Name="Fired";Expression = {[Datetime]::ParseExact($_.Датауво�
 
 ```
 
+```
+$date = "03.12.2023"
+
+$culture = Get-Culture
+$culture = [System.Globalization.CultureInfo]::CreateSpecificCulture("ru-ru")
+
+$date.ToDateTime($culture)
+$date.ToDateTime($null)
+```
 ### Проверка и создание каталога ###
 ```powershell
 if (!(test-path $reportFolder)){New-Item -Path $reportFolder -ItemType directory}
