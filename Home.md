@@ -1,6 +1,6 @@
 # Cheatsheet
-[PowerShell](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-PowerShell)
-[Bash](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-Bash)
+[PowerShell](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-PowerShell)   
+[Bash](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-Bash)   
 [CMD](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-CMD)
 
 # Active Directory
