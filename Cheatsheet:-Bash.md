@@ -1,3 +1,8 @@
+# bash
+
+find ./ -name "file"
+
+
 # vi
 vimtutor
 
