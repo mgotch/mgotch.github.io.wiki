@@ -5,12 +5,13 @@ get-date -f yyyyMMdd_hhmmss
 
 if (($ADuser.accountExpires -eq "9223372036854775807") -or ($ADuser.accountExpires -eq "0")){$expires = "Never"} else {$expires = ([datetime]::fromfiletime($ADuser.accountExpires)).ToString("yyyy.MM.dd")}
 
-Select *, @{Name="Fired";Expression = {[Datetime]::ParseExact($_.Датаувольнения, 'dd.MM.yyyy', $null)}}
-
+$timestamp = $([DateTime]::now.Tostring("yyyyMMdd_HHmmss"))
 ```
 
+Конверсия строки в дату
 ```
 $date = "03.12.2023"
+[Datetime]::ParseExact($date, 'dd.MM.yyyy', $null)
 
 $culture = Get-Culture
 $culture = [System.Globalization.CultureInfo]::CreateSpecificCulture("ru-ru")
