@@ -24,3 +24,11 @@ $date.ToDateTime($null)
 if (!(test-path $reportFolder)){New-Item -Path $reportFolder -ItemType directory}
 ```
 
+### Группы AD ###
+```
+$ps = Get-ADComputer "computer" –Properties MemberOf 
+$groups = $pc.MemberOf|?{$_ -like '*computers_*'}
+#OR#
+$groups = Get-ADPrincipalGroupMembership $pc.SamAccountName|?{$_.name -like '*computers_*'}
+```
+Рекурсивно: https://www.sysadmins.lv/blog-en/efficient-way-to-get-ad-user-membership-recursively-with-powershell.aspx
