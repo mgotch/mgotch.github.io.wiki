@@ -41,8 +41,4 @@ Get-ADGroup -LDAPFilter ("(member:1.2.840.113556.1.4.1941:={0})" -f $dn) | selec
 #<attribute name>:<matching rule OID>:=<value>
 #1.2.840.113556.1.4.1941 | LDAP_MATCHING_RULE_IN_CHAIN | This rule is limited to filters that apply to the DN. This is a special "extended" match #operator that walks the chain of ancestry in objects all the way to the root until it finds a match.
 
-
-<!--EndFragment-->
-</body>
-</html>
 ```
