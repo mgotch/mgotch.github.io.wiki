@@ -32,3 +32,8 @@ $groups = $pc.MemberOf|?{$_ -like '*computers_*'}
 $groups = Get-ADPrincipalGroupMembership $pc.SamAccountName|?{$_.name -like '*computers_*'}
 ```
 Рекурсивно: https://www.sysadmins.lv/blog-en/efficient-way-to-get-ad-user-membership-recursively-with-powershell.aspx
+```
+$username = 'mgoch'
+$dn = (Get-ADUser $username).DistinguishedName
+Get-ADGroup -LDAPFilter ("(member:1.2.840.113556.1.4.1941:={0})" -f $dn) | select -expand Name | sort Name  
+```
