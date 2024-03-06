@@ -42,5 +42,6 @@ Get-ADGroup -LDAPFilter ("(member:1.2.840.113556.1.4.1941:=$dn)") | select -expa
 # https://learn.microsoft.com/en-us/windows/win32/adsi/search-filter-syntax
 #<attribute name>:<matching rule OID>:=<value>
 #1.2.840.113556.1.4.1941 | LDAP_MATCHING_RULE_IN_CHAIN | This rule is limited to filters that apply to the DN. This is a special "extended" match #operator that walks the chain of ancestry in objects all the way to the root until it finds a match.
+# То есть, если у группы в свойстве member нет этого dn, но есть другие dn, то ищем в других dn по дереву. Нашли в потомках, значит возвращаем оригинальную группу
 
 ```
