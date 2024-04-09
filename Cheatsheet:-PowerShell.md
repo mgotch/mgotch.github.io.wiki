@@ -48,6 +48,8 @@ Get-ADGroup -LDAPFilter ("(member:1.2.840.113556.1.4.1941:=$dn)") | select -expa
 ### Работа с реестром
 ```
 # .NET
+# RegistryHive https://learn.microsoft.com/ru-ru/dotnet/api/microsoft.win32.registryhive?view=net-8.0
+# SetValue https://learn.microsoft.com/ru-ru/dotnet/api/microsoft.win32.registrykey.setvalue?view=net-8.0
 $reg = [Microsoft.Win32.RegistryKey]::OpenRemoteBaseKey('LocalMachine', $computer)
 $regkey = $reg.OpenSubkey("SYSTEM\CurrentControlSet\Control\Session Manager\CProIntegrity",$true)
 $regkey.SetValue("CheckMode",0)
