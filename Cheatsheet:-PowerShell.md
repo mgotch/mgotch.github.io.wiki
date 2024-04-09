@@ -9,7 +9,7 @@ $timestamp = $([DateTime]::now.Tostring("yyyyMMdd_HHmmss"))
 ```
 
 Конверсия строки в дату
-```
+``` powershell
 $date = "03.12.2023"
 [Datetime]::ParseExact($date, 'dd.MM.yyyy', $null)
 
@@ -26,14 +26,14 @@ if (!(test-path $reportFolder)){New-Item -Path $reportFolder -ItemType directory
 ```
 
 ### Группы AD ###
-```
+``` powershell
 $ps = Get-ADComputer "computer" –Properties MemberOf 
 $groups = $pc.MemberOf|?{$_ -like '*computers_*'}
 #OR#
 $groups = Get-ADPrincipalGroupMembership $pc.SamAccountName|?{$_.name -like '*computers_*'}
 ```
 Рекурсивно: https://www.sysadmins.lv/blog-en/efficient-way-to-get-ad-user-membership-recursively-with-powershell.aspx
-```
+```powershell
 $username = 'mgoch'
 $dn = (Get-ADUser $username).DistinguishedName
 #Get-ADGroup -LDAPFilter ("(member:1.2.840.113556.1.4.1941:={0})" -f $dn) | select -expand Name | sort Name  
@@ -46,7 +46,7 @@ Get-ADGroup -LDAPFilter ("(member:1.2.840.113556.1.4.1941:=$dn)") | select -expa
 ```
 
 ### Работа с реестром
-```
+```powershell
 # .NET
 # RegistryHive https://learn.microsoft.com/ru-ru/dotnet/api/microsoft.win32.registryhive?view=net-8.0
 # SetValue https://learn.microsoft.com/ru-ru/dotnet/api/microsoft.win32.registrykey.setvalue?view=net-8.0
