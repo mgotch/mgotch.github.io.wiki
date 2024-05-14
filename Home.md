@@ -15,7 +15,6 @@
 https://github.com/mgotch/mgotch.github.io/wiki/Windows-Update
 
 # Linux
-[vi](https://github.com/mgotch/mgotch.github.io/wiki/vi)   
 [Start](https://github.com/mgotch/mgotch.github.io/wiki/Linux%E2%80%90Start)
 
 # Notes 
