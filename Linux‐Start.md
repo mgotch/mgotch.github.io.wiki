@@ -1,4 +1,24 @@
-## Proxy
+### New User
+Password: ` makepasswd --crypt --clearfrom passwd.txt `
+
+``` bash
+USER=mgoch
+ID_PUB="ssh-ed25519 AAAAC3NzaC1lZDI1Nddd5AAAAINFdgFkjOgbopHzasaszU2Qc5jKOstgJ"
+PASSWD="i10Ods3ucA"
+useradd -m $USER -p $PASSWD --shell /bin/bash
+# Redhat: wheel,admin 
+usermod -aG wheel,admin $USER
+# Ubuntu: sudo,adm
+usermod -aG sudo,adm $USER
+mkdir /home/$USER/.ssh/
+echo $ID_PUB > /home/$USER/.ssh/authorized_keys
+chown -R $USER:$USER /home/$USER/.ssh
+chmod 700 /home/$USER/.ssh
+chmod 600 /home/$USER/.ssh/authorized_keys
+
+```
+
+### Proxy
 ```
 proxy="http://proxy:3128"
 echo "export http_proxy=$proxy" >> ~/.bashrc
