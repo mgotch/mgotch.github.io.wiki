@@ -2,7 +2,7 @@
 Password: ` makepasswd --crypt --clearfrom passwd.txt `
 
 ``` bash
-USER=mgoch
+USER=test
 ID_PUB="ssh-ed25519 AAAAC3NzaC1lZDI1Nddd5AAAAINFdgFkjOgbopHzasaszU2Qc5jKOstgJ"
 PASSWD="i10Ods3ucA"
 useradd -m $USER -p $PASSWD --shell /bin/bash
