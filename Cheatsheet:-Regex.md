@@ -1,4 +1,5 @@
 \1 \2 \3 - Zabbix group number
+$1 $2 $3 - Grafana group number
 
 ?: - non capturing group
 
