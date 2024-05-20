@@ -2,6 +2,7 @@
 [PowerShell](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-PowerShell)   
 [CMD](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-CMD)   
 [Bash](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-Bash)   
+[RegEx](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-Regex)
 ### Linux
 [Start](https://github.com/mgotch/mgotch.github.io/wiki/Linux%E2%80%90Start)
 ### Microsoft Exchange
