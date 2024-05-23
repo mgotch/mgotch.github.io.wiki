@@ -1,3 +1,8 @@
+Медленно:
+`Get-Content `
+Быстро:
+` [System.IO.File]::ReadAllLines($_.FullName) `
+
 ### Работа с датой ###
 ``` powershell
 (Get-Date).toString("yyyy/MM/dd HH:mm:ss")
