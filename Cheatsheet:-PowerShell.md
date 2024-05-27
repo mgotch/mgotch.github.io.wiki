@@ -1,7 +1,12 @@
 Медленно:
-`Get-Content `
+`Get-Content `  
 Быстро:
 ` [System.IO.File]::ReadAllLines($_.FullName) `
+
+Медленно:
+`$report| select -Unique Voucher, vouchernum|measure `  
+Быстро:
+` $report| sort -Unique Voucher, vouchernum|measure `
 
 ### Работа с датой ###
 ``` powershell
