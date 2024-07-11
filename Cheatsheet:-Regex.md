@@ -1,8 +1,8 @@
 \1 \2 \3 - Zabbix group number  
 $1 $2 $3 - Grafana group number
 
-\s - space
-(?:\n|.)* - все символы, включая конец строки 
+\s - space  
+(?:\n|.)* - все символы, включая конец строки  
 ?: - non capturing group
 
 ```
