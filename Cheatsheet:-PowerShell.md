@@ -13,7 +13,12 @@
 (Get-Date).toString("yyyy/MM/dd HH:mm:ss")
 get-date -f yyyyMMdd_hhmmss
 
-if (($ADuser.accountExpires -eq "9223372036854775807") -or ($ADuser.accountExpires -eq "0")){$expires = "Never"} else {$expires = ([datetime]::fromfiletime($ADuser.accountExpires)).ToString("yyyy.MM.dd")}
+# истечение срока действия учетной записи
+if (($ADuser.accountExpires -eq "9223372036854775807") -or ($ADuser.accountExpires -eq "0")){$expires = "Never"} else {$expires = 
+# истечение пароля
+[datetime]::FromFileTime($ADuser."msDS-UserPasswordExpiryTimeComputed")
+
+([datetime]::fromfiletime($ADuser.accountExpires)).ToString("yyyy.MM.dd")}
 
 $timestamp = $([DateTime]::now.Tostring("yyyyMMdd_HHmmss"))
 ```
