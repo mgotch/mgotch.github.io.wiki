@@ -44,3 +44,15 @@ https://learn.microsoft.com/en-US/exchange/troubleshoot/setup/event-106-msexchan
 HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Perflib\009\
 
 `New-perfcounters –definitionfilename “C:\Program Files\Microsoft\Exchange Server\V15\Setup\Perf\MSExchangeTenantMonitoringPerformanceCounters.xml"`
+
+
+### The Cluster Service service depends on the Csv File System Driver service which failed to start because of the following error: 
+The system cannot find the file specified.
+
+> The Cluster Virtual Miniport Driver service failed to start due to the following error: 
+> The service cannot be started, either because it is disabled or because it has no enabled devices associated with it.
+
+**Причина**
+Отсутствует Microsoft Failover Cluster Virtual Adapter
+**Решение**
+Установить карту вручную через Add Legacy Hardware
