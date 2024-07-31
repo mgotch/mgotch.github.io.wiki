@@ -53,6 +53,9 @@ The system cannot find the file specified.
 > The service cannot be started, either because it is disabled or because it has no enabled devices associated with it.
 
 **Причина**
+
 Отсутствует Microsoft Failover Cluster Virtual Adapter
+
 **Решение**
+
 Установить карту вручную через Add Legacy Hardware
