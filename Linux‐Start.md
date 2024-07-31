@@ -5,9 +5,11 @@ ID_PUB="ssh-ed25519 AAAAC3NzaC1lZDI1Nddd5AAAAINFdgFkjOgbopHzasaszU2Qc5jKOstgJ"
 PASSWD="i10Ods3ucA"  # makepasswd --crypt --clearfrom passwd.txt
 useradd -m $USER -p $PASSWD --shell /bin/bash
 # Redhat: wheel,admin 
-usermod -aG wheel,admin $USER
+usermod -aG wheel $USER
+usermod -aG admin $USER
 # Ubuntu: sudo,adm
-usermod -aG sudo,adm $USER
+usermod -aG sudo $USER
+usermod -aG adm $USER
 mkdir /home/$USER/.ssh/
 echo $ID_PUB > /home/$USER/.ssh/authorized_keys
 chown -R $USER:$USER /home/$USER/.ssh
