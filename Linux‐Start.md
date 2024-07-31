@@ -4,7 +4,7 @@ Password: ` makepasswd --crypt --clearfrom passwd.txt `
 ``` bash
 USER=test
 ID_PUB="ssh-ed25519 AAAAC3NzaC1lZDI1Nddd5AAAAINFdgFkjOgbopHzasaszU2Qc5jKOstgJ"
-PASSWD="i10Ods3ucA"
+PASSWD="i10Ods3ucA" #makepasswd --crypt --clearfrom passwd.txt
 useradd -m $USER -p $PASSWD --shell /bin/bash
 # Redhat: wheel,admin 
 usermod -aG wheel,admin $USER
