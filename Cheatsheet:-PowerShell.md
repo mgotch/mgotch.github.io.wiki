@@ -1,8 +1,23 @@
+### Быстро и медленно ###
+## Чтение файла
 Медленно:
 `Get-Content `  
 Быстро:
 ` [System.IO.File]::ReadAllLines($_.FullName) `
 
+## Создание массива
+$reportline = [PSCustomObject]@{}
+
+Медленно:
+# на каждой операции += создается новый массив на один элемент больше, и в него копируется старый массив
+$report = @()
+$report += $reportline
+
+Быстро:
+$report = New-Object System.Collections.Generic.List[PSCustomObject]
+[void]$report.Add($reportline)
+
+## Выбор уникальных значений
 Медленно:
 `$report| select -Unique Voucher, vouchernum|measure `  
 Быстро:
