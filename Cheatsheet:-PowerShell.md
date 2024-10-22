@@ -9,13 +9,16 @@
 $reportline = [PSCustomObject]@{}
 
 Медленно:
+```
 # на каждой операции += создается новый массив на один элемент больше, и в него копируется старый массив
 $report = @()
 $report += $reportline
-
+```
 Быстро:
+```
 $report = New-Object System.Collections.Generic.List[PSCustomObject]
 [void]$report.Add($reportline)
+```
 
 ## Выбор уникальных значений
 Медленно:
