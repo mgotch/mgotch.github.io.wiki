@@ -14,15 +14,19 @@
 get-date -f yyyyMMdd_hhmmss
 
 # истечение срока действия учетной записи
-if (($ADuser.accountExpires -eq "9223372036854775807") -or ($ADuser.accountExpires -eq "0")){$expires = "Never"} else {$expires = 
+if (($ADuser.accountExpires -eq "9223372036854775807") -or ($ADuser.accountExpires -eq "0")){
+    $expires = "Never"
+}
 # истечение пароля
 [datetime]::FromFileTime($ADuser."msDS-UserPasswordExpiryTimeComputed")
 
-([datetime]::fromfiletime($ADuser.accountExpires)).ToString("yyyy.MM.dd")}
+([datetime]::FromFileTime($ADuser.accountExpires)).ToString("yyyy.MM.dd")}
 
 $timestamp = $([DateTime]::now.Tostring("yyyyMMdd_HHmmss"))
-```
 
+#Unix Timestamp
+$date = (Get-Date 01.01.1970) + ([System.TimeSpan]::fromseconds($hist.clock))
+```
 Конверсия строки в дату
 ``` powershell
 $date = "03.12.2023"
