@@ -1,11 +1,11 @@
-## Быстро и медленно
-### Чтение файла
+### Быстро и медленно
+#### Чтение файла
 Медленно:
 `Get-Content `  
 Быстро:
 ` [System.IO.File]::ReadAllLines($_.FullName) `
 
-## Создание массива
+#### Создание массива
 $reportline = [PSCustomObject]@{}
 
 Медленно:
@@ -19,8 +19,7 @@ $report += $reportline
 $report = New-Object System.Collections.Generic.List[PSCustomObject]
 [void]$report.Add($reportline)
 ```
-
-### Выбор уникальных значений
+#### Выбор уникальных значений
 Медленно:
 `$report| select -Unique Voucher, vouchernum|measure `  
 Быстро:
