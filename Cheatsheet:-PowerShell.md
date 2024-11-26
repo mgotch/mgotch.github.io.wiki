@@ -1,11 +1,11 @@
-# Быстро и медленно
-## Чтение файла
+### Быстро и медленно
+#### Чтение файла
 Медленно:
 `Get-Content `  
 Быстро:
 ` [System.IO.File]::ReadAllLines($_.FullName) `
 
-## Создание массива
+#### Создание массива
 $reportline = [PSCustomObject]@{}
 
 Медленно:
@@ -19,13 +19,13 @@ $report += $reportline
 $report = New-Object System.Collections.Generic.List[PSCustomObject]
 [void]$report.Add($reportline)
 ```
-## Выбор уникальных значений
+#### Выбор уникальных значений
 Медленно:
 `$report| select -Unique Voucher, vouchernum|measure `  
 Быстро:
 ` $report| sort -Unique Voucher, vouchernum|measure `
 
-# Работа с датой ###
+### Работа с датой
 ``` powershell
 (Get-Date).toString("yyyy/MM/dd HH:mm:ss")
 get-date -f yyyyMMdd_hhmmss
@@ -56,7 +56,7 @@ $date.ToDateTime($culture)
 $date.ToDateTime($null)
 ```
 
-### Проверка и создание каталога ###
+### Проверка и создание каталога
 ```powershell
 if (!(test-path $reportFolder)){New-Item -Path $reportFolder -ItemType directory}
 ```
