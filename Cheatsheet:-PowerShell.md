@@ -1,5 +1,5 @@
-### Быстро и медленно ###
-## Чтение файла
+## Быстро и медленно
+### Чтение файла
 Медленно:
 `Get-Content `  
 Быстро:
@@ -20,7 +20,7 @@ $report = New-Object System.Collections.Generic.List[PSCustomObject]
 [void]$report.Add($reportline)
 ```
 
-## Выбор уникальных значений
+### Выбор уникальных значений
 Медленно:
 `$report| select -Unique Voucher, vouchernum|measure `  
 Быстро:
