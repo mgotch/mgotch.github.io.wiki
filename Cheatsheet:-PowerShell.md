@@ -97,7 +97,8 @@ Invoke-Command -ComputerName $computer -ScriptBlock {set-ItemProperty -Path $usi
 Invoke-Command -ComputerName $computer -ScriptBlock {set-ItemProperty -Path $using:hklm -Name FileCheckCycle -Value 0 -Verbose} -Verbose
 ```
 ### Массивы байтов
-
+https://renenyffenegger.ch/notes/Windows/PowerShell/language/type/array/byte/index
+``` powershell
 # эти массивы идентичны
 [byte[]] $byte_array = 65,66,67,90
 [byte[]] $another_array = 0x41, 0x42, 0x43, 0x5A
@@ -115,3 +116,4 @@ $string = "4142435A"
 # Alternatively, the get-content cmdLet can be used with -encoding byte -raw or -asByteStream to get a file's content as byte array.
 
 Set-Content "c:\temp\file.bin" -Value $byteArray -Encoding byte
+```
