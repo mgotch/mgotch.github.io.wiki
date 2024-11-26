@@ -96,3 +96,22 @@ $hklm = "HKLM:\SYSTEM\CurrentControlSet\Control\Session Manager\CProIntegrity"
 Invoke-Command -ComputerName $computer -ScriptBlock {set-ItemProperty -Path $using:hklm -Name CheckMode -Value 0 -Verbose} -Verbose
 Invoke-Command -ComputerName $computer -ScriptBlock {set-ItemProperty -Path $using:hklm -Name FileCheckCycle -Value 0 -Verbose} -Verbose
 ```
+### Массивы байтов
+
+# эти массивы идентичны
+[byte[]] $byte_array = 65,66,67,90
+[byte[]] $another_array = 0x41, 0x42, 0x43, 0x5A
+
+# Если в оригинале с разделителем-пробелом (как в реестре)
+$string = "41 42 43 5A"
+[byte[]]$ByteArray = $string -split ' ' -replace '..', '0x$&'
+
+# Если в оригинале потоком (как в групповой политике)
+$string = "4142435A"
+[byte[]]$ByteArray =  $string -split '(..)' -ne '' -replace '..', '0x$&'
+
+# File content as byte array
+# A file can be read into a byte array with the method [System.IO.File]::ReadAllBytes and written with [System.IO.File]::WriteAllBytes.
+# Alternatively, the get-content cmdLet can be used with -encoding byte -raw or -asByteStream to get a file's content as byte array.
+
+Set-Content "c:\temp\file.bin" -Value $byteArray -Encoding byte
