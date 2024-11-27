@@ -6,11 +6,10 @@
 ` [System.IO.File]::ReadAllLines($_.FullName) `
 
 #### Создание массива
-$reportline = [PSCustomObject]@{}
-
 Медленно:
 ```
 # на каждой операции += создается новый массив на один элемент больше, и в него копируется старый массив
+$reportline = [PSCustomObject]@{}
 $report = @()
 $report += $reportline
 ```
