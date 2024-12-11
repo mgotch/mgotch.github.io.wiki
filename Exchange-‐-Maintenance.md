@@ -1,14 +1,11 @@
 # Как устанавливать кумулятивные обновления
-
 ### На DC 
 ```
 setup.exe /PrepareAD /IAcceptExchangeServerLicenseTerms
 setup.exe /PrepareAllDomains /IAcceptExchangeServerLicenseTerms
 ```
 ### На обновляемом сервере
-
 Перевести в режим обслуживания
-
 ```
 $MyServer = $env:COMPUTERNAME  
 $MyServer Set-ServerComponentState  
