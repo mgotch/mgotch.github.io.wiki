@@ -115,3 +115,10 @@ $string = "4142435A"
 
 Set-Content "c:\temp\file.bin" -Value $byteArray -Encoding byte
 ```
+
+###Запуск внешних команд
+```
+& команда "строковый массив аргументов"
+& git "commit", "-m", ""initial""
+```
+```
