@@ -1,5 +1,5 @@
 ### Cheatsheet
-[PowerShell](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-PowerShell)   
+[PowerShell](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet - PowerShell)   
 [CMD](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-CMD)   
 [Bash](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-Bash)   
 [RegEx](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-Regex)
