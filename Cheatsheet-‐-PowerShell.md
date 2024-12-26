@@ -122,3 +122,8 @@ Set-Content "c:\temp\file.bin" -Value $byteArray -Encoding byte
 & git "commit", "-m", ""initial""
 ```
 ```
+
+### Типы в сборке
+```
+[System.Reflection.Assembly]::LoadFrom(" E:\Temp\SMBServer\net20\SMBLibrary.dll").GetTypes()| %{$_.FullName}
+```
