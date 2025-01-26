@@ -4,7 +4,7 @@
 [Bash](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-Bash)   
 [RegEx](https://github.com/mgotch/mgotch.github.io/wiki/Cheatsheet:-Regex)
 ### Linux
-[Start](https://github.com/mgotch/mgotch.github.io/wiki/Linux%E2%80%90Start) 
+[Start](https://github.com/mgotch/mgotch.github.io/wiki/Linux%E2%80%90Start)  
 [[SOCKS 5 proxies for Linux]]
 ### Microsoft Exchange
 [Обслуживание](https://github.com/mgotch/mgotch.github.io/wiki/Exchange:-Maintenance)  
