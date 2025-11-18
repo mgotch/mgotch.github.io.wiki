@@ -38,6 +38,9 @@ if (($ADuser.accountExpires -eq "9223372036854775807") -or ($ADuser.accountExpir
 
 ([datetime]::FromFileTime($ADuser.accountExpires)).ToString("yyyy.MM.dd")}
 
+# LastLogonTimestamp - реплицируемый вариант LastLogon
+[datetime]::FromFileTime(LastLogonTimestamp)
+
 $timestamp = $([DateTime]::now.Tostring("yyyyMMdd_HHmmss"))
 
 #Unix Timestamp
