@@ -7,3 +7,6 @@ NirSoft https://www.nirsoft.net/utils/
 MobaXterm https://mobaxterm.mobatek.net/download.html  
 FAR Manager https://www.farmanager.com/download.php  
 Wireshark https://www.wireshark.org/download.html  
+EveryThing https://www.voidtools.com/downloads/
+UltraSearch 2.1.2 
+TreeSize 4.7
