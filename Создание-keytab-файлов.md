@@ -12,7 +12,8 @@ ktpass сама регистрирует SPN.
 c:\tools\MITKerberos\klist.exe -e -t -k -t c:\temp\my-server.keytab
 ```
 
-Пример для Kaspersky Web Traffic Security
+Пример для Kaspersky Web Traffic Security.
+KWTS, KSMG требует корректного разрешения обратной зоны DNS, так как (проверено wireshark) они используют значение PTR в sname (странно). Если PTR не разрешается, в sname будет IP-адрес, что гарантированно приведет к ошибке PRINCIPAL UNKNOWN.
 ```
 rem LDAP
 ktpass.exe -princ kwts@CONTOSO.TEST -mapuser kwts@CONTOSO.TEST -crypto AES256-SHA1 -ptype KRB5_NT_PRINCIPAL -setupn -pass find-the-pass-in-keepass -out c:\temp\kwts\kwts.keytab
