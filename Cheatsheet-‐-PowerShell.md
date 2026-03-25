@@ -27,7 +27,7 @@ $report = New-Object System.Collections.Generic.List[PSCustomObject]
 ### Работа с датой
 ``` powershell
 (Get-Date).toString("yyyy/MM/dd HH:mm:ss")
-get-date -f yyyyMMdd_hhmmss
+get-date -f yyyyMMdd_HHmmss
 
 # истечение срока действия учетной записи
 if (($ADuser.accountExpires -eq "9223372036854775807") -or ($ADuser.accountExpires -eq "0")){
