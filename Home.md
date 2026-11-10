@@ -8,7 +8,7 @@
 [[SOCKS 5 proxies for Linux]]
 ### Microsoft Exchange
 [Обслуживание](https://github.com/mgotch/mgotch.github.io/wiki/Exchange:-Maintenance)  
-[Scripting Agent](https://github.com/mgotch/mgotch.github.io/wiki/Exchange:-Scripting-Agent)  
+[Scripting Agent](https://github.com/mgotch/mgotch.github.io/wiki/Exchange-%E2%80%90-Scripting-Agent)  
 [Ошибки](https://github.com/mgotch/mgotch.github.io/wiki/Exchange:-%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8)
 ### Active Directory
 [Функции PDC](https://github.com/mgotch/mgotch.github.io/wiki/ADDS-%E2%80%90-PDC)  
